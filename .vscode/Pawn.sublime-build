@@ -1,0 +1,13 @@
+{
+    "selector": "source.pwn", 
+    "working_dir": "C:/Users/Administrator/Documents/GitHub/HopePride-main/pawno", 
+    "file_regex": "(.*?)\\(([0-9]*)[- 0-9]*\\)", 
+    "cmd": [
+        "pawncc.exe", 
+        "$file", 
+        "-o$file_path/$file_base_name", 
+        "-;+", 
+        "-(+", 
+        "-d3"
+    ]
+}
